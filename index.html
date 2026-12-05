@@ -1,129 +1,82 @@
-         <!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="hi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Zone - Best AI Tools for Your Business</title>
-    <style>
-        body { margin: 0; font-family: Arial, sans-serif; background-color: #0f111a; color: white; }
-        header { display: flex; justify-content: space-between; padding: 20px; background-color: #1a1d2d; align-items: center; }
-        .logo { font-size: 24px; font-weight: bold; color: #4a90e2; }
-        .hero { text-align: center; padding: 50px 20px; }
-        .hero h1 { font-size: 36px; margin-bottom: 20px; }
-        .hero h1 span { color: #8b5cf6; }
-        .hero p { color: #a0aec0; margin-bottom: 30px; line-height: 1.6; }
-        .search-container { display: flex; justify-content: center; margin-bottom: 30px; }
-        .search-container input { padding: 15px; width: 60%; max-width: 400px; border-radius: 30px 0 0 30px; border: none; outline: none; background: #1a1d2d; color: white; }
-        .search-container button { padding: 15px 30px; border-radius: 0 30px 30px 0; border: none; background: #6366f1; color: white; font-weight: bold; cursor: pointer; }
-        .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 20px; max-width: 1200px; margin: 0 auto; }
-        .tool-card { background-color: #1a1d2d; border-radius: 15px; overflow: hidden; }
-        .card-header { padding: 40px 20px; text-align: center; position: relative; }
-        .badge { position: absolute; top: 10px; right: 10px; padding: 5px 10px; border-radius: 10px; font-size: 12px; font-weight: bold; }
-        .badge-free { background-color: #10b981; color: white; }
-        .badge-paid { background-color: #8b5cf6; color: white; }
-        .tool-title { margin: 0; font-size: 28px; font-weight: bold; }
-        .tool-content { padding: 20px; }
-        .tool-name { font-size: 20px; margin: 0 0 10px 0; }
-        .category-tag { background: #2d3748; padding: 5px 10px; border-radius: 15px; font-size: 12px; color: #a0aec0; display: inline-block; margin-bottom: 15px; }
-        .tool-desc { color: #a0aec0; font-size: 14px; margin-bottom: 20px; line-height: 1.5; }
-        .btn { display: block; width: 100%; padding: 12px 0; text-align: center; background: #2d3748; color: white; text-decoration: none; border-radius: 8px; font-weight: bold; box-sizing: border-box; }
-        .btn:hover { background: #4a5568; }
-    </style>
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b18">
+<title>NEXVYRA AI — Think Beyond</title>
+<style>
+:root{--bg:#080b18;--panel:#11182b;--panel2:#151f36;--line:#293653;--txt:#f5f7ff;--muted:#aab5cc;--p:#8b5cf6;--c:#22d3ee;--ok:#65d6a2}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 78% -8%,#33205d 0,transparent 35%),var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 max(5%,calc((100% - 1160px)/2));border-bottom:1px solid #ffffff16;background:#080b18e8;backdrop-filter:blur(14px);position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:1px;font-size:19px}.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--p),var(--c));display:grid;place-items:center;color:white;font-weight:950;box-shadow:0 5px 24px #8b5cf655}.brand small{display:block;font-size:9px;letter-spacing:3px;color:#9eacc8;margin-top:1px}
+nav{display:flex;align-items:center;gap:20px}nav a{color:var(--muted);text-decoration:none;font-size:13px}nav a:hover{color:white}
+button{font:inherit}.btn{border:0;border-radius:12px;padding:11px 16px;color:white;font-weight:750;background:linear-gradient(110deg,var(--p),#536dfe);cursor:pointer}.btn.secondary{background:#202b46;border:1px solid #394766}.btn:disabled{opacity:.5;cursor:not-allowed}
+main{max-width:1160px;margin:auto;padding:38px 22px 70px}.hero{text-align:center;padding:46px 0 32px}.pill{display:inline-block;border:1px solid #8b5cf677;background:#8b5cf620;color:#d3c8ff;border-radius:99px;padding:7px 13px;font-size:11px;font-weight:800;letter-spacing:1px}
+h1{font-size:clamp(38px,7vw,70px);line-height:1.03;letter-spacing:-2.5px;margin:20px 0 14px}.grad{background:linear-gradient(90deg,#fff,#b59aff,#67e8f9);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:690px;margin:0 auto;color:var(--muted);line-height:1.7;font-size:16px}
+.search{max-width:700px;margin:25px auto 0;display:flex;gap:9px;padding:8px;background:#121a30;border:1px solid #35415f;border-radius:16px}.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;padding:0 11px}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin:37px 0 16px}.section-head h2{font-size:23px;margin:0}.section-head p{font-size:13px;color:var(--muted);margin:5px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card,.panel{background:linear-gradient(145deg,#151f36,#101629);border:1px solid var(--line);border-radius:18px;padding:19px}.card{min-height:155px;cursor:pointer;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#8b75ed}.ico{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#8b5cf626;font-size:21px;margin-bottom:13px}.card h3{margin:0 0 7px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+.workspace{margin-top:32px;display:grid;grid-template-columns:1.2fr .8fr;gap:15px}.panel h2{font-size:19px;margin:0 0 6px}.muted{color:var(--muted);font-size:13px;line-height:1.6}.tabs{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}.tab{padding:8px 11px;border:1px solid #34415e;background:#111a2e;color:#c7d1e6;border-radius:10px;font-size:12px;cursor:pointer}.tab.active{background:#6048b7;border-color:#9279ff;color:white}
+textarea,input,select{font:inherit}.field{width:100%;background:#0a1020;border:1px solid #35415f;border-radius:12px;color:white;padding:12px;outline:0}.field:focus{border-color:#9279ff}textarea.field{min-height:88px;resize:vertical}.row{display:flex;gap:9px;align-items:center}.row>*{flex:1;min-width:0}.actions{display:flex;gap:9px;margin-top:10px;flex-wrap:wrap}.messages{height:210px;overflow:auto;display:flex;flex-direction:column;gap:9px;margin:15px 0}.bubble{max-width:90%;padding:11px 13px;border-radius:13px;font-size:13px;line-height:1.55}.bot{background:#1b2743;align-self:flex-start}.user{background:#5b4acb;align-self:flex-end}
+.output{min-height:75px;border:1px dashed #465574;border-radius:12px;padding:12px;margin-top:12px;color:#c7d2e8;font-size:13px;white-space:pre-wrap}.hidden{display:none!important}.notice{margin-top:17px;padding:13px 15px;background:#0d1425;border:1px solid #25314b;border-radius:12px;color:#aab5cc;font-size:12px;line-height:1.6}
+footer{text-align:center;padding:24px;color:#8290aa;border-top:1px solid #ffffff16;font-size:12px}
+.modal{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.modal.show{display:flex}.modalbox{width:min(420px,100%);background:#121a2e;border:1px solid #3b4968;border-radius:20px;padding:22px}.modalbox h2{margin:0 0 5px}.modalbox .field{margin-top:10px}
+@media(max-width:800px){nav a{display:none}.grid{grid-template-columns:repeat(2,1fr)}.workspace{grid-template-columns:1fr}}
+@media(max-width:470px){.grid{grid-template-columns:1fr}.hero{padding-top:28px}.search .btn{padding:10px}.section-head{margin-top:28px}header{padding:0 16px}}
+</style></head>
 <body>
-    <header>
-        <div class="logo">⚙️ AI Zone</div>
-        <div>☰</div>
-    </header>
-
-    <div class="hero">
-        <h1>Discover The Best <br><span>AI Tools</span> for Your Business</h1>
-        <p>Explore our curated directory of top artificial intelligence tools. Boost your productivity, automate tasks, and step into the future.</p>
-        <div class="search-container">
-            <input type="text" placeholder="Search for 'Video Generator'...">
-            <button>Search</button>
-        </div>
-    </div>
-
-    <div class="tools-grid">
-        <div class="tool-card">
-            <div class="card-header" style="background: #10b981;">
-                <span class="badge badge-free" style="background: rgba(0,0,0,0.5);">Freemium</span>
-                <h3 class="tool-title" style="color: white;">ChatGPT</h3>
-            </div>
-            <div class="tool-content">
-                <h4 class="tool-name">ChatGPT</h4>
-                <span class="category-tag">Text / Chat</span>
-                <p class="tool-desc">Advanced conversational AI by OpenAI. Great for coding, writing, and brainstorming.</p>
-                <a href="#" class="btn">Get Tool ↗</a>
-            </div>
-        </div>
-
-        <div class="tool-card">
-            <div class="card-header" style="background: #8b5cf6;">
-                <span class="badge badge-paid">Paid</span>
-                <h3 class="tool-title" style="color: white;">Midjourney</h3>
-            </div>
-            <div class="tool-content">
-                <h4 class="tool-name">Midjourney</h4>
-                <span class="category-tag">Image Gen</span>
-                <p class="tool-desc">Creates stunning, highly detailed AI-generated images from simple text prompts.</p>
-                <a href="#" class="btn">Get Tool ↗</a>
-            </div>
-        </div>
-
-        <div class="tool-card">
-            <div class="card-header" style="background: #f59e0b;">
-                <span class="badge badge-paid" style="background: rgba(0,0,0,0.5);">Free Trial</span>
-                <h3 class="tool-title" style="color: white;">Jasper</h3>
-            </div>
-            <div class="tool-content">
-                <h4 class="tool-name">Jasper AI</h4>
-                <span class="category-tag">Copywriting</span>
-                <p class="tool-desc">The ultimate AI copywriter tailored for marketers, bloggers, and businesses.</p>
-                <a href="#" class="btn">Get Tool ↗</a>
-            </div>
-        </div>
-
-        <div class="tool-card">
-            <div class="card-header" style="background: linear-gradient(135deg, #FF512F, #DD2476);">
-                <span class="badge badge-free" style="background: #10b981;">High Commission</span>
-                <h3 class="tool-title" style="color: white;">InVideo AI</h3>
-            </div>
-            <div class="tool-content">
-                <h4 class="tool-name">InVideo</h4>
-                <span class="category-tag">Video Gen</span>
-                <p class="tool-desc">Sirf text likhein aur AI aapke liye poori video, voiceover aur subtitles bana dega.</p>
-                <a href="#" class="btn">Get Tool ↗</a>
-            </div>
-        </div>
-
-        <div class="tool-card">
-            <div class="card-header" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);">
-                <span class="badge badge-paid" style="background: #f59e0b;">Trending</span>
-                <h3 class="tool-title" style="color: white;">Pictory</h3>
-            </div>
-            <div class="tool-content">
-                <h4 class="tool-name">Pictory AI</h4>
-                <span class="category-tag">Video Gen</span>
-                <p class="tool-desc">Lambe articles ya blogs ko automatically chote aur viral videos mein convert karein.</p>
-                <a href="#" class="btn">Get Tool ↗</a>
-            </div>
-        </div>
-
-        <div class="tool-card">
-            <div class="card-header" style="background: linear-gradient(135deg, #00C9FF, #92FE9D);">
-                <span class="badge badge-free" style="background: rgba(0,0,0,0.5);">Freemium</span>
-                <h3 class="tool-title" style="color: black;">Canva AI</h3>
-            </div>
-            <div class="tool-content">
-                <h4 class="tool-name">Canva Magic Studio</h4>
-                <span class="category-tag">Design</span>
-                <p class="tool-desc">Bina kisi skill ke professional designs, logos, aur social media posts banayein.</p>
-                <a href="#" class="btn">Get Tool ↗</a>
-            </div>
-        </div>
-    </div>
-</body>
-</html>
-       
+<header>
+ <div class="brand"><div class="mark">N</div><div>NEXVYRA<small>ARTIFICIAL INTELLIGENCE</small></div></div>
+ <nav><a href="#tools">AI Tools</a><a href="#studio">Studio</a><a href="#chat">AI Chat</a><button class="btn" onclick="openLogin()">Sign in</button></nav>
+</header>
+<main>
+<section class="hero">
+ <div class="pill">✦ YOUR NEXT-GENERATION AI WORKSPACE</div>
+ <h1>Think Beyond.<br><span class="grad">Create Anything.</span></h1>
+ <p class="lead">AI चैट, क्रिएटिविटी, पढ़ाई और डिजिटल काम — एक ही जगह। अपने विचारों को अगले स्तर तक ले जाएँ।</p>
+ <div class="search"><input id="search" placeholder="कौन-सा AI टूल चाहिए? जैसे image, video, writing..." onkeydown="if(event.key==='Enter')filterTools()"><button class="btn" onclick="filterTools()">Explore</button></div>
+</section>
+<section id="tools"><div class="section-head"><div><h2>Explore AI Tools</h2><p>एक प्लेटफॉर्म, कई संभावनाएँ</p></div></div>
+<div class="grid" id="toolGrid">
+ <div class="card" data-key="chat chatbot assistant questions"><div class="ico">✦</div><h3>AI Chat</h3><p>सवाल पूछें, विचार समझें और हिंदी या English में बातचीत करें।</p></div>
+ <div class="card" data-key="image photo art picture generator"><div class="ico">🎨</div><h3>Image Studio</h3><p>अपने विचार से AI इमेज बनाने के लिए प्रॉम्प्ट तैयार करें।</p></div>
+ <div class="card" data-key="video reels shorts movie"><div class="ico">🎬</div><h3>Video Studio</h3><p>रील्स, शॉर्ट्स और वीडियो के लिए स्क्रिप्ट व सीन प्लान।</p></div>
+ <div class="card" data-key="writer writing caption post story"><div class="ico">✍️</div><h3>AI Writer</h3><p>कैप्शन, पोस्ट, लेख और कंटेंट के ड्राफ्ट तैयार करें।</p></div>
+ <div class="card" data-key="study education notes quiz"><div class="ico">📚</div><h3>Study Assistant</h3><p>कठिन टॉपिक समझें, नोट्स और अभ्यास प्रश्न बनाएँ।</p></div>
+ <div class="card" data-key="code coding website programming"><div class="ico">💻</div><h3>Code Assistant</h3><p>कोड के उदाहरण और वेबसाइट बनाने में मदद पाएँ।</p></div>
+</div></section>
+<section class="workspace" id="studio">
+ <div class="panel">
+  <h2>Creative Studio</h2><p class="muted">कंटेंट का आइडिया लिखें और शुरुआती ड्राफ्ट बनाएँ।</p>
+  <div class="tabs"><button class="tab active" onclick="setMode('image',this)">🎨 Image Prompt</button><button class="tab" onclick="setMode('video',this)">🎬 Video Script</button><button class="tab" onclick="setMode('writer',this)">✍️ Writing</button></div>
+  <textarea class="field" id="idea" placeholder="अपना आइडिया लिखें... उदाहरण: बिहार के गाँव पर 15 सेकंड की प्रेरणादायक रील"></textarea>
+  <div class="actions"><button class="btn" onclick="makeDraft()">Create draft</button><button class="btn secondary" onclick="document.getElementById('idea').value=''">Clear</button></div>
+  <div class="output" id="studioOutput">आपका ड्राफ्ट यहाँ दिखाई देगा।</div>
+ </div>
+ <div class="panel" id="chat">
+  <h2>✦ NEXVYRA AI Chat</h2><p class="muted">यह अभी फ्रंटएंड डेमो है।</p>
+  <div class="messages" id="messages"><div class="bubble bot">नमस्ते! NEXVYRA AI में आपका स्वागत है। आज आप क्या बनाना या सीखना चाहते हैं?</div></div>
+  <div class="row"><input class="field" id="chatInput" placeholder="अपना सवाल लिखें..." onkeydown="if(event.key==='Enter')sendChat()"><button class="btn" onclick="sendChat()">Send</button></div>
+ </div>
+</section>
+<section class="panel" style="margin-top:15px" id="account">
+ <h2>Your Dashboard</h2><p class="muted">अकाउंट, सेव किए गए प्रोजेक्ट और पसंदीदा टूल्स का डैशबोर्ड — यह अभी डेमो स्क्रीन है।</p>
+ <div class="grid" style="margin-top:14px">
+  <div class="card"><div class="ico">👤</div><h3>My Account</h3><p id="accountStatus">अभी Guest के रूप में देख रहे हैं।</p></div>
+  <div class="card"><div class="ico">📁</div><h3>My Projects</h3><p>आपके बनाए गए प्रोजेक्ट यहाँ दिखेंगे।</p></div>
+  <div class="card"><div class="ico">⭐</div><h3>Premium</h3><p>भविष्य में अतिरिक्त सुविधाओं की योजना।</p></div>
+ </div>
+</section>
+<div class="notice"><b>महत्वपूर्ण:</b> यह पहला फ्रंटएंड प्रोटोटाइप है। चैट के जवाब और स्टूडियो आउटपुट अभी डेमो हैं। असली AI Chat, इमेज/वीडियो जनरेशन और सुरक्षित Login के लिए सर्वर, डेटाबेस और AI API कनेक्शन चाहिए। API keys को HTML/ब्राउज़र में कभी न रखें।</div>
+</main>
+<footer>© 2026 NEXVYRA AI · Think Beyond. Create Anything.</footer>
+<div class="modal" id="loginModal"><div class="modalbox"><h2>Welcome to NEXVYRA</h2><p class="muted">यह सैंपल UI है; अकाउंट अभी सर्वर पर सेव नहीं होगा।</p><input class="field" id="loginName" placeholder="आपका नाम"><input class="field" id="loginEmail" type="email" placeholder="ईमेल (वैकल्पिक)"><div class="actions"><button class="btn" onclick="demoLogin()">Continue demo</button><button class="btn secondary" onclick="closeLogin()">Cancel</button></div></div></div>
+<script>
+let mode='image';
+function filterTools(){let q=document.getElementById('search').value.toLowerCase().trim();document.querySelectorAll('#toolGrid .card').forEach(c=>c.style.display=(!q||c.innerText.toLowerCase().includes(q)||c.dataset.key.includes(q))?'block':'none');document.getElementById('tools').scrollIntoView({behavior:'smooth'});}
+function setMode(m,el){mode=m;document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));el.classList.add('active');}
+function makeDraft(){let idea=document.getElementById('idea').value.trim();let out=document.getElementById('studioOutput');if(!idea){out.textContent='पहले अपना आइडिया लिखें।';return;}let text=mode==='image'?'IMAGE PROMPT\\n'+idea+'\\nStyle: cinematic, high detail, balanced composition, professional lighting.':mode==='video'?'VIDEO SCRIPT\\nConcept: '+idea+'\\nScene 1 (0–5s): आकर्षक शुरुआत और स्पष्ट विजुअल।\\nScene 2 (5–10s): मुख्य बात या कहानी।\\nScene 3 (10–15s): याद रहने वाला अंत और छोटा CTA.\\nVoiceover: सरल, स्वाभाविक हिंदी।':'WRITING DRAFT\\nविषय: '+idea+'\\nशुरुआत: एक आकर्षक हुक।\\nमुख्य भाग: सरल भाषा में 2–3 उपयोगी बातें।\\nअंत: छोटा निष्कर्ष और पाठक के लिए अगला कदम।';out.textContent=text;}
+function sendChat(){let input=document.getElementById('chatInput'),q=input.value.trim();if(!q)return;let box=document.getElementById('messages');let u=document.createElement('div');u.className='bubble user';u.textContent=q;box.appendChild(u);let b=document.createElement('div');b.className='bubble bot';b.textContent='यह NEXVYRA का शुरुआती डेमो है। असली AI उत्तर के लिए अगले चरण में सुरक्षित सर्वर और AI API जोड़नी होगी।';box.appendChild(b);input.value='';box.scrollTop=box.scrollHeight;}
+function openLogin(){document.getElementById('loginModal').classList.add('show')}function closeLogin(){document.getElementById('loginModal').classList.remove('show')}
+function demoLogin(){let n=document.getElementById('loginName').value.trim();if(!n){alert('कृपया अपना नाम लिखें।');return;}document.getElementById('accountStatus').textContent='नमस्ते, '+n+'! आप Demo mode में हैं।';closeLogin();}
+</script></body></html>
