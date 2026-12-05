@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080b18">
-<title>NEXVYRA AI — Think Beyond</title>
+<title>KD AI — Think Beyond</title>
 <style>
 :root{--bg:#080b18;--panel:#11182b;--panel2:#151f36;--line:#293653;--txt:#f5f7ff;--muted:#aab5cc;--p:#8b5cf6;--c:#22d3ee;--ok:#65d6a2}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 78% -8%,#33205d 0,transparent 35%),var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
@@ -26,7 +26,7 @@ footer{text-align:center;padding:24px;color:#8290aa;border-top:1px solid #ffffff
 </style></head>
 <body>
 <header>
- <div class="brand"><div class="mark">N</div><div>NEXVYRA<small>ARTIFICIAL INTELLIGENCE</small></div></div>
+ <div class="brand"><div class="mark">N</div><div>KD AI<small>ARTIFICIAL INTELLIGENCE</small></div></div>
  <nav><a href="#tools">AI Tools</a><a href="#studio">Studio</a><a href="#chat">AI Chat</a><button class="btn" onclick="openLogin()">Sign in</button></nav>
 </header>
 <main>
@@ -54,8 +54,8 @@ footer{text-align:center;padding:24px;color:#8290aa;border-top:1px solid #ffffff
   <div class="output" id="studioOutput">आपका ड्राफ्ट यहाँ दिखाई देगा।</div>
  </div>
  <div class="panel" id="chat">
-  <h2>✦ NEXVYRA AI Chat</h2><p class="muted">यह अभी फ्रंटएंड डेमो है।</p>
-  <div class="messages" id="messages"><div class="bubble bot">नमस्ते! NEXVYRA AI में आपका स्वागत है। आज आप क्या बनाना या सीखना चाहते हैं?</div></div>
+  <h2>✦ KD AI Chat</h2><p class="muted">यह अभी फ्रंटएंड डेमो है।</p>
+  <div class="messages" id="messages"><div class="bubble bot">नमस्ते! KD AI में आपका स्वागत है। आज आप क्या बनाना या सीखना चाहते हैं?</div></div>
   <div class="row"><input class="field" id="chatInput" placeholder="अपना सवाल लिखें..." onkeydown="if(event.key==='Enter')sendChat()"><button class="btn" onclick="sendChat()">Send</button></div>
  </div>
 </section>
@@ -69,14 +69,14 @@ footer{text-align:center;padding:24px;color:#8290aa;border-top:1px solid #ffffff
 </section>
 <div class="notice"><b>महत्वपूर्ण:</b> यह पहला फ्रंटएंड प्रोटोटाइप है। चैट के जवाब और स्टूडियो आउटपुट अभी डेमो हैं। असली AI Chat, इमेज/वीडियो जनरेशन और सुरक्षित Login के लिए सर्वर, डेटाबेस और AI API कनेक्शन चाहिए। API keys को HTML/ब्राउज़र में कभी न रखें।</div>
 </main>
-<footer>© 2026 NEXVYRA AI · Think Beyond. Create Anything.</footer>
-<div class="modal" id="loginModal"><div class="modalbox"><h2>Welcome to NEXVYRA</h2><p class="muted">यह सैंपल UI है; अकाउंट अभी सर्वर पर सेव नहीं होगा।</p><input class="field" id="loginName" placeholder="आपका नाम"><input class="field" id="loginEmail" type="email" placeholder="ईमेल (वैकल्पिक)"><div class="actions"><button class="btn" onclick="demoLogin()">Continue demo</button><button class="btn secondary" onclick="closeLogin()">Cancel</button></div></div></div>
+<footer>© 2026 KD AI · Think Beyond. Create Anything.</footer>
+<div class="modal" id="loginModal"><div class="modalbox"><h2>Welcome to KD AI</h2><p class="muted">यह सैंपल UI है; अकाउंट अभी सर्वर पर सेव नहीं होगा।</p><input class="field" id="loginName" placeholder="आपका नाम"><input class="field" id="loginEmail" type="email" placeholder="ईमेल (वैकल्पिक)"><div class="actions"><button class="btn" onclick="demoLogin()">Continue demo</button><button class="btn secondary" onclick="closeLogin()">Cancel</button></div></div></div>
 <script>
 let mode='image';
 function filterTools(){let q=document.getElementById('search').value.toLowerCase().trim();document.querySelectorAll('#toolGrid .card').forEach(c=>c.style.display=(!q||c.innerText.toLowerCase().includes(q)||c.dataset.key.includes(q))?'block':'none');document.getElementById('tools').scrollIntoView({behavior:'smooth'});}
 function setMode(m,el){mode=m;document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));el.classList.add('active');}
 function makeDraft(){let idea=document.getElementById('idea').value.trim();let out=document.getElementById('studioOutput');if(!idea){out.textContent='पहले अपना आइडिया लिखें।';return;}let text=mode==='image'?'IMAGE PROMPT\\n'+idea+'\\nStyle: cinematic, high detail, balanced composition, professional lighting.':mode==='video'?'VIDEO SCRIPT\\nConcept: '+idea+'\\nScene 1 (0–5s): आकर्षक शुरुआत और स्पष्ट विजुअल।\\nScene 2 (5–10s): मुख्य बात या कहानी।\\nScene 3 (10–15s): याद रहने वाला अंत और छोटा CTA.\\nVoiceover: सरल, स्वाभाविक हिंदी।':'WRITING DRAFT\\nविषय: '+idea+'\\nशुरुआत: एक आकर्षक हुक।\\nमुख्य भाग: सरल भाषा में 2–3 उपयोगी बातें।\\nअंत: छोटा निष्कर्ष और पाठक के लिए अगला कदम।';out.textContent=text;}
-function sendChat(){let input=document.getElementById('chatInput'),q=input.value.trim();if(!q)return;let box=document.getElementById('messages');let u=document.createElement('div');u.className='bubble user';u.textContent=q;box.appendChild(u);let b=document.createElement('div');b.className='bubble bot';b.textContent='यह NEXVYRA का शुरुआती डेमो है। असली AI उत्तर के लिए अगले चरण में सुरक्षित सर्वर और AI API जोड़नी होगी।';box.appendChild(b);input.value='';box.scrollTop=box.scrollHeight;}
+function sendChat(){let input=document.getElementById('chatInput'),q=input.value.trim();if(!q)return;let box=document.getElementById('messages');let u=document.createElement('div');u.className='bubble user';u.textContent=q;box.appendChild(u);let b=document.createElement('div');b.className='bubble bot';b.textContent='यह KD AI का शुरुआती डेमो है। असली AI उत्तर के लिए अगले चरण में सुरक्षित सर्वर और AI API जोड़नी होगी।';box.appendChild(b);input.value='';box.scrollTop=box.scrollHeight;}
 function openLogin(){document.getElementById('loginModal').classList.add('show')}function closeLogin(){document.getElementById('loginModal').classList.remove('show')}
 function demoLogin(){let n=document.getElementById('loginName').value.trim();if(!n){alert('कृपया अपना नाम लिखें।');return;}document.getElementById('accountStatus').textContent='नमस्ते, '+n+'! आप Demo mode में हैं।';closeLogin();}
 </script></body></html>
